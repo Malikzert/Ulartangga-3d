@@ -81,7 +81,3 @@ Proyek ini bersifat open-source dan berada di bawah lisensi [MIT](https://openso
 <p align="center">Dikembangkan dengan ❤️ oleh <a href="https://www.google.com/search?q=https://github.com/Malikzert">Malikzert</a></p>
 
 ```
-
-**Apakah ada screenshot atau demo gambar dari permainan ini?** Jika ada, sangat disarankan untuk menambahkannya di bawah bagian "Tentang" agar orang bisa langsung melihat visual 3D-nya\! Mau saya bantu buatkan placeholder gambarnya?
-
-```
